@@ -1,0 +1,16 @@
+templates:
+  weekly_watched:
+    name: Most Watched This Week
+    mdblist_list: https://mdblist.com/lists/official/<<media_type>>/most-watched-week
+    summary: Titles most watched by MDBList members over the past week.
+    sort_title: "!050_Most Watched This Week"
+    collection_order: custom
+    sync_mode: sync
+    visible_library: true
+    radarr_add_missing: false
+    sonarr_add_missing: false
+
+collections:
+  MDBList Most Watched:
+    template:
+      name: weekly_watched

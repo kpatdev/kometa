@@ -12,6 +12,7 @@ external_templates:
     visible_shared: true
     radarr_tag_<<key>>: kometa_<<collection_name>>
     sonarr_tag_<<key>>: kometa_<<collection_name>>
+    name_popular: Popular on TMDb
     name_trending: Trending on TMDb
     name_airing_today: Shows Airing Today
     image: chart/<<style>>/<<mapping_name_encoded>>
@@ -25,6 +26,20 @@ templates:
     tmdb_<<chart>>: <<limit_<<key>>>>
 
 collections:
+  TMDb Popular:
+    variables:
+      style: color
+      key: popular
+    template:
+      - name: tmdb
+      - name: shared
+        translation_key: tmdb_popular
+      - name: custom
+    collection_order: custom
+    sync_mode: sync
+    radarr_add_missing: false
+    sonarr_add_missing: false
+
   TMDb Trending:
     variables:
       style: color
